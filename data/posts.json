@@ -163,5 +163,16 @@
     "image": "images/2026-11-25-4304e1db.jpg",
     "trend_note": "Nie użyto trendu, post opiera się na ponadczasowej tematyce działania kamer offline",
     "source_urls": []
+  },
+  {
+    "id": "2026-11-30-098a8190",
+    "date": "2026-11-30",
+    "question": "Czy monitoring działa podczas awarii prądu?",
+    "title": "Monitoring przy awarii prądu – co warto wiedzieć",
+    "post": "Awaria prądu to sytuacja, w której wiele systemów przestaje działać – ale monitoring CCTV może nadal chronić Twój dom lub firmę. Kluczowe jest zapewnienie zasilania awaryjnego: kamery IP często działają w trybie PoE, więc jeśli switch lub router jest podłączony do UPS, obraz będzie nagrywany i dostępny w podglądzie na telefonie. Niektóre rejestratory posiadają wbudowane baterie lub możliwość podłączenia zewnętrznych akumulatorów, które utrzymują pracę przez kilka godzin. Dodatkowo, w przypadku zasilania awaryjnego, system może kontynuować zapis na dysku twardym lub w chmurze (jeśli połączenie internetowe jest dostępne). Dlatego przy projektowaniu monitoringu warto uwzględnić UPS lub baterię podtrzymującą najważniejsze elementy – kamery, rejestrator i router. Dzięki temu w momencie, gdy nastąpi przerwa w dostawie prądu, nadal będziesz mieć dostęp do bieżących nagrań i powiadomień. Masz pytania, jak dobrać odpowiednie rozwiązanie? Napisz do nas, a pomożemy dopasować system do Twojej nieruchomości. #monitoring #bezpieczeństwo #awariaprądu #UPS",
+    "image_prompt": "A realistic indoor security camera mounted on a ceiling, showing a modern IP dome camera with visible lens, connected to a PoE switch with a small UPS unit nearby; the scene is lit with neutral daylight, no people, 4:3 aspect ratio, high detail, realistic rendering, no text or logos",
+    "image": "images/2026-11-30-098a8190.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowym temacie bezpieczeństwa przy awarii zasilania.",
+    "source_urls": []
   }
 ]
