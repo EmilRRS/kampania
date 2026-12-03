@@ -174,5 +174,16 @@
     "image": "images/2026-11-30-098a8190.jpg",
     "trend_note": "Nie użyto trendu, post opiera się na ponadczasowym temacie bezpieczeństwa przy awarii zasilania.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-03-63cd7f03",
+    "date": "2026-12-03",
+    "question": "Czy potrzebuję rejestratora do kamer?",
+    "title": "Czy potrzebuję rejestratora do kamer?",
+    "post": "Tak, w typowej instalacji kamer IP potrzebny jest rejestrator – NVR (Network Video Recorder). To on zbiera strumienie wideo, zapisuje je na dysku i umożliwia podgląd na telefonie czy komputerze. Dzięki NVR możesz ustawić harmonogramy nagrywania, wykrywanie ruchu i zdalny dostęp, co jest kluczowe zarówno w domu, jak i w małej firmie. Jeśli nie chcesz fizycznego urządzenia, istnieją rozwiązania chmurowe, ale wymagają stabilnego łącza i miesięcznej subskrypcji. W każdym przypadku warto dobrać pojemność dysku do liczby kamer i czasu przechowywania materiału. Masz pytania, jakie rozwiązanie będzie najlepsze dla Twojej nieruchomości? Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #kameryIP #smartHome",
+    "image_prompt": "A realistic indoor scene showing a modern IP security camera mounted on a white ceiling, with a sleek NVR device on a wooden desk, cables neatly organized, soft natural lighting, 4:3 aspect ratio, photorealistic, high detail, no text or logos",
+    "image": "images/2026-12-03-63cd7f03.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowych informacjach.",
+    "source_urls": []
   }
 ]
