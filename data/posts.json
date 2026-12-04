@@ -185,5 +185,18 @@
     "image": "images/2026-12-03-63cd7f03.jpg",
     "trend_note": "Nie użyto trendu, post opiera się na ponadczasowych informacjach.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-04-29e7bd28",
+    "date": "2026-12-04",
+    "question": "Czy mogę oglądać kamery na telefonie?",
+    "title": "Podgląd z kamer na telefonie",
+    "post": "Tak, nasze kamery IP możesz oglądać na smartfonie w czasie rzeczywistym. Po zakończeniu instalacji konfigurujemy aplikację, którą pobierzesz z App Store lub Google Play. Dzięki połączeniu 4G/Wi‑Fi masz dostęp do obrazu z dowolnego miejsca – w domu, w pracy czy w podróży. Aplikacja umożliwia podgląd na żywo, odtwarzanie zapisów oraz powiadomienia o wykrytych ruchach. Wszystko zabezpieczone hasłem i szyfrowaniem, więc Twoja prywatność jest chroniona. Masz pytania lub chcesz dobrać system do swojego domu, firmy lub wspólnoty? Napisz do nas, a przygotujemy ofertę dopasowaną do Twoich potrzeb. #monitoring #kameraIP #smartfon #bezpieczeństwo",
+    "image_prompt": "A realistic modern living room interior, ceiling-mounted sleek IP security camera visible in the corner, a hand holding a smartphone showing a live camera feed on the screen, natural soft lighting, high detail, 4:3 aspect ratio, no text or logos",
+    "image": "images/2026-12-04-29e7bd28.jpg",
+    "trend_note": "Wykorzystano aktualny trend inteligentnych kamer, które umożliwiają podgląd z telefonu",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxONjZGc3g4WlEtXzVadFdjYkhRd19MT3k1MS1qWUZpc1VwVkFzd05wN3VzX0xEck1iN1JQY0JfZ19neDU1X3ZnRkN1NFJsNE1GMXROVkg5VVFpa1cwcWwxZ3RUc1NrNFduY0ZDazlmS3dxZ2xxclo3cWVNeU9ySGhlSnRMVk0tUkU1Z291SkFPS0pSVEVqVnItZExaSEpxMkFFSmxQTg?oc=5"
+    ]
   }
 ]
