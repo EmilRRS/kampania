@@ -211,5 +211,18 @@
     "source_urls": [
       "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYVNBazhRUGpFYk5LaDc1am15Q3Jvb2MwTnRZZGMtaEFnUC05N1gxX3NCMllIU2o3YzBRaFV1M2FrR0wtMXJscDBGdzZmOVF6Sk9lR1p5Z0VPSlpoek04MzJwbGM1VUFDOXgzNFY1aENDallTY3FIVHBWUV9fNGZMNHE1T3VWd2FROFNyb2tmSEFZWXRtYXVkdEs4WnZUVGJuRTg2MUVDWGxPUXItMEhZbWc5Y0FKdGRFUHE4a2VrcE0zc2ptXzlTcFFpT1htdnJyTVNmZ2JqX25fME0?oc=5"
     ]
+  },
+  {
+    "id": "2026-12-10-4df01c2d",
+    "date": "2026-12-10",
+    "question": "Na co zwrócić uwagę przy monitoringu małej firmy?",
+    "title": "Monitoring małej firmy – co warto sprawdzić",
+    "post": "Planując monitoring w małej firmie, warto zwrócić uwagę na kilka kluczowych elementów. Po pierwsze – określ, które obszary są najważniejsze: wejście, recepcja, magazyn i miejsce przechowywania dokumentów. Dobierz kamery IP o odpowiedniej rozdzielczości (minimum 1080p) i kącie widzenia, aby zapewnić czytelny obraz. Zdecyduj, czy sieć przewodowa czy Wi‑Fi lepiej spełni Twoje wymagania – przewodowa daje większą stabilność, Wi‑Fi ułatwia instalację. Pamiętaj o bezpiecznym przechowywaniu nagrań: lokalny rejestrator NVR lub chmura z szyfrowaniem. Zabezpiecz dostęp hasłami i regularnie aktualizuj oprogramowanie, aby uniknąć luk w cyberbezpieczeństwie. Integracja z alarmem i możliwość podglądu na smartfonie zwiększą kontrolę. Na wypadek przerwy w zasilaniu warto zainwestować w UPS. Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #biznes #CCTV",
+    "image_prompt": "A realistic 4:3 image showing a modern office interior with a wall-mounted IP security camera, visible cables, a sleek NVR unit on a desk, and a smartphone displaying live camera feed, soft natural lighting, professional and clean aesthetic.",
+    "image": "images/2026-12-10-4df01c2d.jpg",
+    "trend_note": "W poście wykorzystano aktualny trend cyberbezpieczeństwa, podkreślając potrzebę szyfrowania i aktualizacji oprogramowania kamer.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb09MNUlqd01BNE04MzFIR242OXZOUTRXMHNtN0x6SnZ5RW81cDFXcVZnRTdidXpHUFhBcm96dVhxSGx3WlRPNWhLMkYzVndTRHpUckhrLXhCZnJSaHh6WEdOcGtGU24wV3pmM3N3Y3NBNXMxSW40allkTTNuR3psc3kzeDNEY0tkclRtWFVnZUJ5WlMyWTI2YW1udmZxUmtMcXRaNHZWclI0WkxCaDBpSTVaZ3EtY01ESDhWczRzSGFra0NiWEtnb0xMWXljMFc2aTc4cU5Sb19KWnZwaU9jU0p3aTY?oc=5"
+    ]
   }
 ]
