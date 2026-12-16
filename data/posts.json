@@ -235,5 +235,16 @@
     "image": "images/2026-12-15-1e591661.jpg",
     "trend_note": "Nie użyto trendu, ponieważ dostępne nagłówki nie były wiarygodnym odniesieniem do tematu przechowywania nagrań.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-16-be420a3d",
+    "date": "2026-12-16",
+    "question": "Czym różni się kamera IP od analogowej?",
+    "title": "Kamera IP vs analogowa – co wybrać?",
+    "post": "Kamera analogowa i kamera IP – co je różni? Analogowa przesyła sygnał wideo jako ciągły sygnał elektryczny do rejestratora DVR, wymaga osobnych kabli dla obrazu i zasilania, jakość obrazu ograniczona do rozdzielczości przetwornika (np. 720 p). Kamera IP działa w sieci Ethernet, zamienia obraz na pakiety danych, co umożliwia podgląd na smartfonie, skalowalność i rozdzielczość do 4 K. IP nie potrzebuje osobnego rejestratora – zapis odbywa się na serwerze lub w chmurze. Dodatkowo kamery IP oferują zdalną konfigurację, detekcję ruchu i analizy wideo. Jeśli chcesz nowoczesny monitoring dopasowany do domu lub firmy, napisz do nas – pomożemy dobrać rozwiązanie. #monitoring #kameryIP #bezpieczeństwo #dom",
+    "image_prompt": "A realistic high-resolution IP security camera mounted on a white wall, showing its lens and housing, with a subtle background of a modern home interior, captured in a 4:3 aspect ratio, photorealistic lighting, no text or logos.",
+    "image": "images/2026-12-16-be420a3d.jpg",
+    "trend_note": "Nie użyto trendu, ponieważ podane nagłówki nie były wiarygodne.",
+    "source_urls": []
   }
 ]
