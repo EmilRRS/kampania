@@ -246,5 +246,16 @@
     "image": "images/2026-12-16-be420a3d.jpg",
     "trend_note": "Nie użyto trendu, ponieważ podane nagłówki nie były wiarygodne.",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-18-66674463",
+    "date": "2026-12-18",
+    "question": "Czy można nagrywać ulicę lub posesję sąsiada?",
+    "title": "Nagrywanie sąsiada – co warto wiedzieć",
+    "post": "Nagrywanie ulicy jest dopuszczalne – jest to przestrzeń publiczna, a kamery zamontowane na Twojej posesji mogą rejestrować przejeżdżające pojazdy i przechodniów. Natomiast rejestrowanie prywatnego podwórka, ogrodu lub okien sąsiada bez jego zgody może naruszać prawo do prywatności. Dlatego ustaw kamerę tak, aby jej pole widzenia obejmowało tylko Twój teren, a ewentualne fragmenty sąsiednich posesji były minimalne i nieidentyfikowalne. Jeśli masz wątpliwości, skonsultuj ustawienie z fachowcem. Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #kameryIP #dom",
+    "image_prompt": "A realistic outdoor IP CCTV camera mounted on a white wall of a modern house, angled to capture the street in front, showing a quiet residential street with parked cars and pedestrians, daylight, 4:3 aspect ratio, high detail, no text or logo",
+    "image": "images/2026-12-18-66674463.jpg",
+    "trend_note": "Nie użyto konkretnego trendu, post opiera się na ponadczasowych zasadach monitoringu",
+    "source_urls": []
   }
 ]
