@@ -257,5 +257,16 @@
     "image": "images/2026-12-18-66674463.jpg",
     "trend_note": "Nie użyto konkretnego trendu, post opiera się na ponadczasowych zasadach monitoringu",
     "source_urls": []
+  },
+  {
+    "id": "2026-12-21-0f132092",
+    "date": "2026-12-21",
+    "question": "Czy monitoring nagrywa w nocy?",
+    "title": "Monitoring w nocy – czy nagrywa?",
+    "post": "Tak, nowoczesny monitoring IP działa także w nocy. Kamery wyposażone są w podczerwień (IR) lub sensory światła, które automatycznie przełączają się przy braku oświetlenia i rejestrują wyraźny obraz w ciemności. Dzięki temu możesz sprawdzić, co działo się po zmroku, zarówno w domu, jak i w firmie. Warto wybrać model z odpowiednią liczbą diod IR i regulacją zasięgu podświetlenia, aby uniknąć efektu \"czarnej plamki\". Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #technologia #CCTV",
+    "image_prompt": "A realistic indoor scene showing a modern IP security camera mounted on a wall, illuminated by its infrared LEDs at night, capturing a clear view of a living room. The camera should appear technically accurate, with visible lens and subtle red IR glow, no logos or text, 4:3 aspect ratio, realistic lighting and textures.",
+    "image": "images/2026-12-21-0f132092.jpg",
+    "trend_note": "Nie użyto żadnego trendu, post opiera się na ponadczasowych informacjach.",
+    "source_urls": []
   }
 ]
